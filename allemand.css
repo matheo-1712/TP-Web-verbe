@@ -1,0 +1,105 @@
+:root { 
+    --bg:#0b0c10;
+    --card:#0b0c10;
+    --text:#ffffff;
+    --muted:#c5c6c7;
+    --accent:#00adb5;
+    --line:#303136;
+
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    background-color: var(--bg);
+    margin:0; 
+
+}
+
+
+main{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+
+article.verb{
+    color: var(--text);
+    background-color: var(--card);
+    border-bottom: 1px solid var(--line);
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
+    padding: 16px;
+}
+
+.verb h2{
+    margin: 0.2rem 0 0.5rem;
+    color: var(--accent);
+}
+
+h2{
+    font-size: 1.2rem;
+    color: var(--text);
+}
+
+.meta{
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.meta strong{
+    color: var(--text);
+}
+
+.tense{
+    margin-top: 0.7rem;
+}
+
+.tense h3{
+    color: var(--accent);
+    font-size: 1.05rem;
+}
+
+table.conj {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--line);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+table.conj th,
+table.conj td {
+    padding: 0.6rem 0.7rem;
+}
+
+table.conj th[scope="row"] {
+    text-align: left;
+    color: var(--muted);
+}
+
+table.conj thead {
+    background: rgba(0, 0, 0, 0.3);
+    border-bottom: 2px solid var(--line);
+}
+
+table.conj tr:last-child {
+    border-bottom: none;
+}
+
+
+header{
+    padding: 20px 24px;
+    border-bottom: 1px;
+}
+
+footer {
+    padding: 20px 24px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    color: var(--muted);
+}
